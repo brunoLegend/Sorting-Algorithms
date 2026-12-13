@@ -1,5 +1,7 @@
 # Sorting Algorithms
 
+![Visual comparison of Merge Sort, Counting Sort, and Radix Sort](sorting-strategies.svg)
+
 Java assignment code covering Merge Sort, Radix Sort, and Counting Sort.
 
 ## Source files
